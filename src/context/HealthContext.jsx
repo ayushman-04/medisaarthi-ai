@@ -1,5 +1,6 @@
 import React, { createContext, useContext, useState, useEffect } from 'react';
 import { computeSimulatedPredictions, computeRiskAssessment, SAMPLE_DISEASES } from '../data/diseaseData';
+import { TRANSLATIONS } from '../data/translations';
 import { 
   predictDiseaseConditions, 
   assessWarningRisk, 
@@ -171,6 +172,13 @@ export const HealthProvider = ({ children }) => {
     return localStorage.getItem('agy_language') || 'en';
   });
 
+  // Accessible Text Size Controller ('normal', 'large', 'xl')
+  const [textSize, setTextSize] = useState(() => {
+    return localStorage.getItem('agy_text_size') || 'normal';
+  });
+
+  const t = TRANSLATIONS[language] || TRANSLATIONS.en;
+
   // Computed Predictions & Risk for current assessment
   const [predictions, setPredictions] = useState(() => {
     return computeSimulatedPredictions(
@@ -273,6 +281,19 @@ export const HealthProvider = ({ children }) => {
   useEffect(() => {
     localStorage.setItem('agy_language', language);
   }, [language]);
+
+  useEffect(() => {
+    localStorage.setItem('agy_text_size', textSize);
+    if (textSize === 'large') {
+      document.documentElement.classList.add('text-size-large');
+      document.documentElement.classList.remove('text-size-xl');
+    } else if (textSize === 'xl') {
+      document.documentElement.classList.add('text-size-xl');
+      document.documentElement.classList.remove('text-size-large');
+    } else {
+      document.documentElement.classList.remove('text-size-large', 'text-size-xl');
+    }
+  }, [textSize]);
 
   // Helper actions
   const selectRegion = (regionId) => {
@@ -491,6 +512,9 @@ export const HealthProvider = ({ children }) => {
         markAllNotificationsRead,
         language,
         setLanguage,
+        textSize,
+        setTextSize,
+        t,
         predictions,
         riskAssessment,
         healthScore,

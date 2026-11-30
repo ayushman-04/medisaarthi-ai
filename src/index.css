@@ -25,7 +25,14 @@
   background: #94a3b8;
 }
 
-/* Custom utility classes */
+/* Text Size Accessibility Scaling */
+html.text-size-large {
+  font-size: 112.5%; /* 18px base */
+}
+
+html.text-size-xl {
+  font-size: 125%; /* 20px base */
+}
 .glass-panel {
   background: rgba(255, 255, 255, 0.85);
   backdrop-filter: blur(12px);
