@@ -54,13 +54,13 @@ export default function Navbar({ onToggleSidebar, isSidebarOpen }) {
             </div>
             <div className="hidden sm:block">
               <span className="text-sm font-extrabold tracking-tight text-navy flex items-center gap-1.5">
-                AI HealthAssistant
+                MediSaarthi AI
                 <span className="text-[10px] uppercase font-bold px-1.5 py-0.5 rounded bg-teal-light text-teal border border-teal/20">
-                  SaaS Demo
+                  Clinical AI
                 </span>
               </span>
               <span className="text-[10px] text-slate-400 block -mt-0.5 font-medium">
-                Intelligent Disease Prediction
+                Decision Support Assistant
               </span>
             </div>
           </div>

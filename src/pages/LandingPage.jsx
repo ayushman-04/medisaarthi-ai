@@ -33,10 +33,10 @@ export default function LandingPage() {
             </div>
             <div>
               <span className="text-base font-extrabold text-navy tracking-tight block">
-                HealthAI Assistant
+                MediSaarthi AI
               </span>
               <span className="text-[10px] text-teal font-bold uppercase tracking-wider block">
-                SaaS Clinical Intelligence
+                Evidence-Grounded Healthcare Assistant
               </span>
             </div>
           </div>
@@ -50,10 +50,10 @@ export default function LandingPage() {
 
           <div className="flex items-center gap-2.5">
             <button
-              onClick={() => setShowAuthModal(true)}
+              onClick={() => navigate('/symptom-checker')}
               className="text-xs font-semibold px-4 py-2 text-navy hover:text-medical transition-colors"
             >
-              Sign In Demo
+              Start Assessment
             </button>
             <button
               onClick={() => navigate('/dashboard')}

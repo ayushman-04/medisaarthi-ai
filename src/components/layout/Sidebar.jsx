@@ -24,18 +24,16 @@ import { useHealth } from '../../context/HealthContext';
 
 const NAV_ITEMS = [
   { path: '/dashboard', label: 'Dashboard', icon: LayoutDashboard },
-  { path: '/symptom-checker', label: 'Smart Symptom Checker', icon: Stethoscope, badge: 'Interactive' },
-  { path: '/body-map', label: '3D Body Map', icon: UserCheck, badge: '3D Web' },
-  { path: '/disease-predictions', label: 'Disease Predictions', icon: Activity },
-  { path: '/explainable-ai', label: 'Explainable AI (XAI)', icon: BrainCircuit, badge: 'SHAP' },
-  { path: '/risk-assessment', label: 'Risk & Urgency Assessment', icon: ShieldAlert },
-  { path: '/follow-up-questions', label: 'Follow-up Questions', icon: HelpCircle },
-  { path: '/health-history', label: 'Health History', icon: History },
-  { path: '/health-reports', label: 'Health Reports (PDF)', icon: FileText },
-  { path: '/ai-assistant', label: 'AI Health Assistant', icon: MessageSquareText },
-  { path: '/voice-assistant', label: 'Multilingual Voice', icon: Mic, badge: 'WebSpeech' },
-  { path: '/health-scorecard', label: 'Health Scorecard', icon: BarChart3 },
-  { path: '/doctor-recommendations', label: 'Doctor Recommendations', icon: UserPlus },
+  { path: '/symptom-checker', label: 'Symptom Checker', icon: Stethoscope, badge: 'Step 1' },
+  { path: '/body-map', label: '3D Anatomical Map', icon: UserCheck, badge: '3D View' },
+  { path: '/follow-up-questions', label: 'Adaptive Questions', icon: HelpCircle, badge: 'Step 2' },
+  { path: '/disease-predictions', label: 'Condition Predictions', icon: Activity, badge: 'Step 3' },
+  { path: '/explainable-ai', label: 'Model Explainability (XAI)', icon: BrainCircuit, badge: 'Insights' },
+  { path: '/risk-assessment', label: 'Safety & Triage Assessment', icon: ShieldAlert, badge: 'Safety' },
+  { path: '/health-reports', label: 'Clinical Report (PDF)', icon: FileText, badge: 'Doctor PDF' },
+  { path: '/health-history', label: 'Assessment History', icon: History },
+  { path: '/ai-assistant', label: 'Medical Assistant Chat', icon: MessageSquareText },
+  { path: '/doctor-recommendations', label: 'Specialist Directory', icon: UserPlus },
   { path: '/settings', label: 'Settings', icon: Settings },
 ];
 
@@ -70,10 +68,10 @@ export default function Sidebar({ isOpen, onClose }) {
             </div>
             <div>
               <span className="text-sm font-extrabold text-navy tracking-tight block">
-                HealthAI Assistant
+                MediSaarthi AI
               </span>
               <span className="text-[10px] text-teal font-semibold tracking-wide block uppercase">
-                SaaS Clinical Demo
+                CSE Major Project
               </span>
             </div>
           </div>

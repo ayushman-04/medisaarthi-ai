@@ -28,10 +28,8 @@ export default function Footer() {
           <Link to="/settings" className="hover:text-medical transition-colors">Settings</Link>
         </div>
 
-        <div className="text-[11px] text-slate-400 flex items-center gap-1.5 text-center sm:text-right">
-          <span>Crafted with</span>
-          <Heart className="w-3.5 h-3.5 text-rose-500 fill-rose-500 inline" />
-          <span>• Simulated Demo Architecture</span>
+        <div className="text-[11px] text-slate-500 flex items-center gap-1.5 text-center sm:text-right font-medium">
+          <span>Final Year Major Project • MediSaarthi AI System</span>
         </div>
       </div>
     </footer>

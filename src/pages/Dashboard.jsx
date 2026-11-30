@@ -79,7 +79,7 @@ export default function Dashboard() {
               <span>{currentDate}</span>
               <span className="opacity-40">•</span>
               <span className="px-2 py-0.5 rounded-full bg-white/10 text-[10px] uppercase font-bold">
-                Clinical Demo v1.0
+                MediSaarthi AI Portal
               </span>
             </div>
             <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight">
@@ -151,7 +151,7 @@ export default function Dashboard() {
               {healthScore} <span className="text-xs font-bold text-slate-400">/ 100</span>
             </span>
             <span className="text-[11px] text-emerald-600 font-medium flex items-center gap-1 mt-1">
-              <Sparkles className="w-3 h-3" /> Simulated score
+              <Sparkles className="w-3 h-3" /> Health Index
             </span>
           </div>
           <div className="w-12 h-12 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center">
@@ -186,7 +186,7 @@ export default function Dashboard() {
                 <Activity className="w-4 h-4 text-teal" />
                 7-Day Health & Wellness Activity Trend
               </h3>
-              <p className="text-xs text-slate-400">Interactive telemetry metrics (Simulated demo data)</p>
+              <p className="text-xs text-slate-400">Weekly vitals tracking</p>
             </div>
             <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-full w-fit">
               Last 7 Days
@@ -242,7 +242,7 @@ export default function Dashboard() {
           <div>
             <div className="flex items-center justify-between pb-3 border-b border-slate-100 mb-4">
               <span className="text-xs font-bold text-navy uppercase tracking-wider flex items-center gap-1.5">
-                <Sparkles className="w-3.5 h-3.5 text-teal" /> Top Simulated Match
+                <Sparkles className="w-3.5 h-3.5 text-teal" /> Top Assessment Match
               </span>
               <span className="text-[11px] font-bold px-2 py-0.5 rounded bg-medical-light text-navy">
                 {topPrediction.confidence}% Match
