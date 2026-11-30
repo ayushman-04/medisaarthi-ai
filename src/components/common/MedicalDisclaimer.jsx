@@ -12,7 +12,7 @@ export default function MedicalDisclaimer({ compact = false }) {
         <div className="flex items-center gap-2">
           <ShieldAlert className="w-4 h-4 text-amber-600 shrink-0" />
           <span className="font-medium">
-            <strong>Demonstration Prototype:</strong> Predictions, SHAP scores, and urgency levels are simulated and not clinically validated. In an emergency, dial local emergency services immediately.
+            <strong>Medical Notice:</strong> MediSaarthi AI is an educational clinical decision-support tool. It does not replace professional medical diagnosis. In case of emergency, call 112 / 102 immediately.
           </span>
         </div>
         <button
@@ -34,14 +34,14 @@ export default function MedicalDisclaimer({ compact = false }) {
         <div className="flex-1">
           <div className="flex items-center justify-between">
             <h4 className="text-sm font-bold text-amber-950 flex items-center gap-2">
-              Non-Clinical AI Healthcare Prototype Notice
+              Important Medical Safety Disclaimer
             </h4>
             <span className="text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 bg-amber-200 text-amber-900 rounded-md">
-              Educational Simulation
+              Clinical Decision Support
             </span>
           </div>
           <p className="text-xs text-amber-800/90 mt-1 leading-relaxed">
-            This platform uses simulated demonstration algorithms and synthetic rule engines to showcase how an AI-driven healthcare assistant functions. It does not provide medical diagnoses, clinical prognosis, or emergency triage. Always consult a qualified medical professional for any health concerns.
+            MediSaarthi AI provides evidence-grounded symptom assessment and pre-consultation summaries. It does not provide clinical diagnoses, prescriptive treatments, or emergency medical dispatch. Always consult a licensed healthcare professional for examination and diagnosis.
           </p>
           <div className="mt-2.5 flex items-center gap-2 text-xs font-semibold text-rose-700">
             <PhoneCall className="w-3.5 h-3.5" />

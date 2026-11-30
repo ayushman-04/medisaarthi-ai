@@ -167,7 +167,7 @@ export default function Sidebar({ isOpen, onClose }) {
               </div>
               <div className="min-w-0">
                 <p className="text-xs font-bold text-navy truncate">{userProfile.fullName}</p>
-                <p className="text-[10px] text-slate-400 truncate">Demo Session Active</p>
+                <p className="text-[10px] text-teal font-medium truncate">Active Patient Session</p>
               </div>
             </div>
             <button
@@ -178,8 +178,8 @@ export default function Sidebar({ isOpen, onClose }) {
               <LogOut className="w-4 h-4" />
             </button>
           </div>
-          <p className="text-[10px] text-slate-400 text-center leading-tight">
-            AI Healthcare Prototype v1.0 • Educational Demo
+          <p className="text-[10px] text-slate-500 font-medium text-center leading-tight">
+            MediSaarthi AI • CSE Final Year Project
           </p>
         </div>
       </aside>
