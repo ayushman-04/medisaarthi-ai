@@ -1,6 +1,7 @@
-import React, { useRef } from 'react';
+import React, { useRef, useState } from 'react';
 import { useHealth } from '../context/HealthContext';
 import { jsPDF } from 'jspdf';
+import { downloadDoctorReportPDF } from '../services/api';
 import { 
   FileText, 
   Download, 
@@ -28,6 +29,35 @@ export default function HealthReports() {
 
   const handlePrint = () => {
     window.print();
+  };
+
+  const [isGeneratingServerPDF, setIsGeneratingServerPDF] = useState(false);
+
+  const handleDownloadServerReport = async () => {
+    setIsGeneratingServerPDF(true);
+    try {
+      const payload = {
+        id: `rpt-${Date.now()}`,
+        patient_name: currentAssessment.personalDetails.fullName || userProfile.fullName,
+        age: currentAssessment.personalDetails.age || userProfile.age,
+        gender: currentAssessment.personalDetails.gender || userProfile.gender,
+        reported_symptoms: currentAssessment.selectedSymptoms,
+        prediction_results: predictions,
+        risk_assessment: riskAssessment,
+        allergies: currentAssessment.medicalBackground?.allergies,
+        current_medications: currentAssessment.medicalBackground?.medications
+      };
+      const ok = await downloadDoctorReportPDF(payload);
+      if (!ok) {
+        // Fallback to client jsPDF
+        handleDownloadPDF();
+      }
+    } catch (e) {
+      console.warn('Backend PDF failed, falling back to browser jsPDF:', e);
+      handleDownloadPDF();
+    } finally {
+      setIsGeneratingServerPDF(false);
+    }
   };
 
   const handleDownloadPDF = () => {
@@ -184,11 +214,12 @@ export default function HealthReports() {
             <span>Print</span>
           </button>
           <button
-            onClick={handleDownloadPDF}
+            disabled={isGeneratingServerPDF}
+            onClick={handleDownloadServerReport}
             className="px-4 py-2 rounded-xl bg-teal hover:bg-teal-hover text-white text-xs font-bold flex items-center gap-2 shadow-md shadow-teal/20 transition-all hover:scale-105"
           >
             <Download className="w-4 h-4" />
-            <span>Download PDF</span>
+            <span>{isGeneratingServerPDF ? 'Generating...' : 'Download Doctor PDF'}</span>
           </button>
         </div>
       </div>

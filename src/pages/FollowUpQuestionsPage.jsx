@@ -1,7 +1,8 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useHealth } from '../context/HealthContext';
 import { getQuestionsForSymptoms } from '../data/followUpQuestions';
+import { getAdaptiveFollowUpQuestions } from '../services/api';
 import { 
   HelpCircle, 
   Sparkles, 
@@ -17,8 +18,32 @@ export default function FollowUpQuestionsPage() {
   const navigate = useNavigate();
   const { currentAssessment, setFollowUpAnswer } = useHealth();
 
-  const questions = getQuestionsForSymptoms(currentAssessment.selectedSymptoms);
+  const [questions, setQuestions] = useState(() => getQuestionsForSymptoms(currentAssessment.selectedSymptoms));
   const [currentIndex, setCurrentIndex] = useState(0);
+
+  useEffect(() => {
+    let isMounted = true;
+    const fetchAdaptive = async () => {
+      try {
+        const res = await getAdaptiveFollowUpQuestions(currentAssessment.selectedSymptoms, currentAssessment.followUpAnswers);
+        if (isMounted && res && res.questions && res.questions.length > 0) {
+          const mapped = res.questions.map(q => ({
+            id: q.id,
+            question: q.question,
+            category: q.category,
+            targetSymptom: q.target_symptom || 'General',
+            options: q.options,
+            rationale: q.why_it_matters
+          }));
+          setQuestions(mapped);
+        }
+      } catch (err) {
+        console.warn('Using local fallback questions:', err);
+      }
+    };
+    fetchAdaptive();
+    return () => { isMounted = false; };
+  }, [currentAssessment.selectedSymptoms]);
 
   const activeQuestion = questions[currentIndex] || questions[0];
   const selectedAnswer = currentAssessment.followUpAnswers[activeQuestion?.id];

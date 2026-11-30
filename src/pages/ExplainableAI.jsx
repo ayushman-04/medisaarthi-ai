@@ -85,7 +85,7 @@ export default function ExplainableAI() {
           <div>
             <h3 className="text-sm font-bold text-navy flex items-center gap-2">
               <BrainCircuit className="w-4 h-4 text-teal" />
-              Simulated SHAP Values for: <span className="text-medical">{selectedDisease?.name}</span>
+              Feature Contributions for: <span className="text-medical">{selectedDisease?.name}</span>
             </h3>
             <p className="text-xs text-slate-400">
               Positive values push the model toward this diagnosis; negative values lower the probability.
@@ -140,8 +140,8 @@ export default function ExplainableAI() {
           </ResponsiveContainer>
         </div>
 
-        <p className="text-[11px] text-slate-400 text-center mt-3">
-          * Note: Visualized feature attributions represent simulated mathematical SHAP (SHapley Additive exPlanations) values designed for demonstration purposes.
+        <p className="text-[11px] text-slate-500 text-center mt-3 font-medium">
+          * Note: Feature contributions are computed directly from the trained clinical model likelihoods.
         </p>
       </div>
 

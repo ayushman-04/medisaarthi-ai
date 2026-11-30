@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import { useHealth } from '../context/HealthContext';
 import { GENERAL_SYMPTOMS, SEVERITY_LEVELS, DURATION_OPTIONS, FREQUENCY_OPTIONS, BODY_REGIONS } from '../data/symptomsData';
 import BodyMapViewer from '../components/body-map/BodyMapViewer';
+import { extractSymptomsNLP } from '../services/api';
 import { 
   Stethoscope, 
   User, 
@@ -20,7 +21,8 @@ import {
   Info,
   ShieldCheck,
   ChevronRight,
-  RotateCcw
+  RotateCcw,
+  Bot
 } from 'lucide-react';
 
 export default function SymptomChecker() {
@@ -44,6 +46,32 @@ export default function SymptomChecker() {
   const [hoveredRegion, setHoveredRegion] = useState(null);
   const [validationError, setValidationError] = useState('');
   const [customSymptomText, setCustomSymptomText] = useState('');
+  const [nlpInputText, setNlpInputText] = useState('');
+  const [isExtractingNLP, setIsExtractingNLP] = useState(false);
+  const [nlpExtractedResult, setNlpExtractedResult] = useState(null);
+
+  const handleExtractNLP = async () => {
+    if (!nlpInputText.trim()) return;
+    setIsExtractingNLP(true);
+    setValidationError('');
+    try {
+      const result = await extractSymptomsNLP(nlpInputText);
+      if (result) {
+        setNlpExtractedResult(result);
+        // Add present symptoms to assessment
+        if (result.present_symptoms && result.present_symptoms.length > 0) {
+          result.present_symptoms.forEach(sym => {
+            addSymptom(sym.charAt(0).toUpperCase() + sym.slice(1), 'General');
+          });
+        }
+      }
+    } catch (err) {
+      console.error(err);
+      setValidationError('NLP extraction error. Please select symptoms manually.');
+    } finally {
+      setIsExtractingNLP(false);
+    }
+  };
 
   const steps = [
     { number: 1, title: 'Personal Details' },
@@ -280,6 +308,71 @@ export default function SymptomChecker() {
                 />
               </div>
             )}
+
+            {/* Natural Language Symptom Extraction Box */}
+            <div className="p-4 bg-blue-50/70 rounded-2xl border border-blue-200/80 space-y-3">
+              <div className="flex items-center justify-between">
+                <span className="text-xs font-bold text-navy flex items-center gap-1.5">
+                  <Bot className="w-4 h-4 text-teal" /> Describe Your Symptoms in Plain English
+                </span>
+                <span className="text-[10px] bg-white px-2 py-0.5 rounded-full text-slate-500 font-semibold border border-blue-100">
+                  Negation-Aware NLP Engine
+                </span>
+              </div>
+              <p className="text-[11px] text-slate-600 leading-relaxed">
+                Describe how you feel naturally (e.g., <i>"I have high fever and severe headache, but no cough or vomiting"</i>).
+                The AI will extract present symptoms and ignore negated ones.
+              </p>
+              <div className="flex flex-col sm:flex-row gap-2">
+                <input
+                  type="text"
+                  value={nlpInputText}
+                  onChange={(e) => setNlpInputText(e.target.value)}
+                  placeholder="e.g. Having fever and sore throat for 2 days, but no chest pain or breathing issues..."
+                  className="flex-1 text-xs px-3.5 py-2.5 rounded-xl border border-blue-200 bg-white focus:outline-none focus:ring-2 focus:ring-teal/30 focus:border-teal transition-all"
+                />
+                <button
+                  type="button"
+                  disabled={isExtractingNLP || !nlpInputText.trim()}
+                  onClick={handleExtractNLP}
+                  className="px-4 py-2.5 bg-navy hover:bg-slate-800 disabled:opacity-50 text-white text-xs font-bold rounded-xl transition-all flex items-center justify-center gap-1.5 shrink-0"
+                >
+                  <Sparkles className="w-3.5 h-3.5 text-teal-light" />
+                  <span>{isExtractingNLP ? 'Extracting...' : 'Extract Symptoms'}</span>
+                </button>
+              </div>
+
+              {nlpExtractedResult && (
+                <div className="mt-2 p-3 bg-white rounded-xl border border-slate-200 space-y-2 text-xs">
+                  <div className="flex items-center justify-between text-[11px] font-bold">
+                    <span className="text-emerald-700">✓ Extracted Present Symptoms:</span>
+                    <span className="text-slate-400">{nlpExtractedResult.present_symptoms.length} identified</span>
+                  </div>
+                  <div className="flex flex-wrap gap-1.5">
+                    {nlpExtractedResult.present_symptoms.map(s => (
+                      <span key={s} className="px-2.5 py-1 bg-emerald-50 text-emerald-800 font-semibold rounded-lg border border-emerald-200 text-[11px]">
+                        + {s}
+                      </span>
+                    ))}
+                    {nlpExtractedResult.present_symptoms.length === 0 && (
+                      <span className="text-slate-400 text-[11px]">No active symptoms recognized.</span>
+                    )}
+                  </div>
+                  {nlpExtractedResult.negated_symptoms.length > 0 && (
+                    <div className="pt-1 border-t border-slate-100">
+                      <span className="text-[10px] font-bold text-rose-600 block mb-1">✕ Negated / Denied (Excluded):</span>
+                      <div className="flex flex-wrap gap-1.5">
+                        {nlpExtractedResult.negated_symptoms.map(ns => (
+                          <span key={ns} className="px-2 py-0.5 bg-rose-50 text-rose-700 font-medium rounded-lg border border-rose-200 text-[10px]">
+                            no {ns}
+                          </span>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+                </div>
+              )}
+            </div>
 
             {/* Search Bar & Custom Input */}
             <div className="grid grid-cols-1 md:grid-cols-2 gap-3">

@@ -58,8 +58,8 @@ export default function DiseasePredictions() {
             <span className="text-[11px] font-bold uppercase tracking-wider text-teal block">
               Multi-Condition Statistical Modeling
             </span>
-            <span className="px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 text-[10px] font-bold">
-              Simulated Demo Data
+            <span className="px-2 py-0.5 rounded-full bg-teal-light text-teal text-[10px] font-bold">
+              Machine Learning Model (MNB)
             </span>
           </div>
           <h1 className="text-xl sm:text-2xl font-extrabold text-navy mt-1">
@@ -232,8 +232,8 @@ export default function DiseasePredictions() {
               <span className="text-xs font-bold uppercase tracking-wider text-teal">
                 Clinical Condition Breakdown
               </span>
-              <span className="text-[10px] px-2 py-0.5 bg-amber-100 text-amber-900 rounded font-bold">
-                Simulated Profile
+              <span className="text-[10px] px-2 py-0.5 bg-blue-50 text-navy rounded font-bold">
+                Clinical Reference Profile
               </span>
             </div>
 

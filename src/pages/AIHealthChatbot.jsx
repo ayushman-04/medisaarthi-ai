@@ -1,6 +1,7 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { useHealth } from '../context/HealthContext';
 import { CHAT_RESPONSES, DEFAULT_BOT_REPLY } from '../data/chatResponses';
+import { sendChatMessage } from '../services/api';
 import { 
   MessageSquareText, 
   Send, 
@@ -11,7 +12,9 @@ import {
   ShieldCheck, 
   HelpCircle,
   PhoneCall,
-  Globe
+  Globe,
+  ExternalLink,
+  BookOpen
 } from 'lucide-react';
 
 const SUGGESTED_PROMPTS_EN = [
@@ -30,7 +33,7 @@ const SUGGESTED_PROMPTS_HI = [
 ];
 
 export default function AIHealthChatbot() {
-  const { language, setLanguage } = useHealth();
+  const { language, setLanguage, currentAssessment } = useHealth();
   const [messages, setMessages] = useState([
     {
       id: 1,
@@ -50,7 +53,7 @@ export default function AIHealthChatbot() {
     messagesEndRef.current?.scrollIntoView({ behavior: 'smooth' });
   }, [messages, isTyping]);
 
-  const handleSend = (textToSend) => {
+  const handleSend = async (textToSend) => {
     const query = (textToSend || inputText).trim();
     if (!query) return;
 
@@ -65,6 +68,32 @@ export default function AIHealthChatbot() {
     setInputText('');
     setIsTyping(true);
 
+    try {
+      const apiRes = await sendChatMessage(
+        query,
+        messages.slice(-6).map(m => ({ sender: m.sender, text: m.text })),
+        currentAssessment.selectedSymptoms,
+        language
+      );
+
+      if (apiRes && apiRes.reply) {
+        const botMessage = {
+          id: Date.now() + 1,
+          sender: 'bot',
+          text: apiRes.reply,
+          citations: apiRes.citations || [],
+          warningFlag: apiRes.warning_flag,
+          time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
+        };
+        setMessages(prev => [...prev, botMessage]);
+        setIsTyping(false);
+        return;
+      }
+    } catch (err) {
+      console.warn('Backend chat error, using local fallback:', err);
+    }
+
+    // Fallback if backend offline
     setTimeout(() => {
       const list = CHAT_RESPONSES[language] || CHAT_RESPONSES.en;
       const lower = query.toLowerCase();
@@ -86,7 +115,7 @@ export default function AIHealthChatbot() {
 
       setMessages(prev => [...prev, botMessage]);
       setIsTyping(false);
-    }, 600);
+    }, 400);
   };
 
   const handleClear = () => {
@@ -176,6 +205,24 @@ export default function AIHealthChatbot() {
                 }`}
               >
                 <div className="whitespace-pre-line">{m.text}</div>
+                {m.citations && m.citations.length > 0 && (
+                  <div className="mt-3 pt-2.5 border-t border-slate-200/80 space-y-1.5">
+                    <span className="text-[10px] font-bold text-teal flex items-center gap-1">
+                      <BookOpen className="w-3 h-3" /> Grounded Evidence Sources:
+                    </span>
+                    {m.citations.map((c, i) => (
+                      <div key={i} className="text-[10px] bg-white p-2 rounded-lg border border-slate-200 space-y-0.5">
+                        <div className="font-bold text-navy flex items-center justify-between">
+                          <span>{c.source_org}</span>
+                          <a href={c.source_url} target="_blank" rel="noreferrer" className="text-teal hover:underline flex items-center gap-0.5">
+                            Source <ExternalLink className="w-2.5 h-2.5" />
+                          </a>
+                        </div>
+                        <p className="text-slate-500 italic">{c.summary}</p>
+                      </div>
+                    ))}
+                  </div>
+                )}
                 <span className="text-[10px] opacity-60 block mt-2 text-right">{m.time}</span>
               </div>
             </div>
