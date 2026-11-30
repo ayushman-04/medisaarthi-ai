@@ -1,5 +1,13 @@
 import React, { createContext, useContext, useState, useEffect } from 'react';
 import { computeSimulatedPredictions, computeRiskAssessment, SAMPLE_DISEASES } from '../data/diseaseData';
+import { 
+  predictDiseaseConditions, 
+  assessWarningRisk, 
+  getAssessmentsFromDB, 
+  saveAssessmentToDB, 
+  deleteAssessmentFromDB,
+  checkBackendHealth 
+} from '../services/api';
 
 const HealthContext = createContext(null);
 
@@ -180,14 +188,70 @@ export const HealthProvider = ({ children }) => {
 
   // Recompute predictions whenever symptoms change
   useEffect(() => {
-    const newPredictions = computeSimulatedPredictions(
-      currentAssessment.selectedSymptoms,
-      currentAssessment.selectedRegions
-    );
-    setPredictions(newPredictions);
-    setRiskAssessment(computeRiskAssessment(currentAssessment.selectedSymptoms, newPredictions));
+    let isMounted = true;
+    const fetchRealPredictions = async () => {
+      try {
+        const [apiPred, apiRisk] = await Promise.all([
+          predictDiseaseConditions(currentAssessment.selectedSymptoms, currentAssessment.followUpAnswers),
+          assessWarningRisk(currentAssessment.selectedSymptoms, currentAssessment.followUpAnswers)
+        ]);
+        
+        if (isMounted && apiPred && apiPred.conditions && apiPred.conditions.length > 0) {
+          // Transform API output to fit frontend representation with genuine confidence & XAI
+          const mapped = apiPred.conditions.map(c => ({
+            id: c.id,
+            name: c.name,
+            category: c.category,
+            confidence: Math.round(c.model_score * 100),
+            matchCount: c.matched_symptoms.length,
+            matchedSymptoms: c.matched_symptoms,
+            commonSymptoms: [...c.matched_symptoms, ...c.unmatched_symptoms],
+            icdCode: c.icd_code,
+            urgency: c.urgency,
+            primarySpecialist: c.primary_specialist,
+            lifestyleAdvice: c.lifestyle_advice,
+            redFlags: c.red_flags,
+            limitations: c.limitations,
+            shapContributions: c.feature_contributions
+          }));
+          setPredictions(mapped);
+          
+          if (apiRisk) {
+            setRiskAssessment({
+              level: apiRisk.risk_level,
+              isEmergency: apiRisk.is_emergency,
+              summary: apiRisk.summary,
+              detectedWarningSigns: apiRisk.detected_warning_signs,
+              recommendedTimeline: apiRisk.recommended_timeframe,
+              urgencyAction: apiRisk.immediate_actions ? apiRisk.immediate_actions[0] : 'Consult a doctor',
+              badge: apiRisk.is_emergency ? 'Immediate Emergency Evaluation' : (apiRisk.risk_level === 'Moderate Risk' ? 'Clinical Consultation Advised' : 'Mild / Monitor at Home'),
+              textColor: apiRisk.is_emergency ? 'text-red-700' : (apiRisk.risk_level === 'Moderate Risk' ? 'text-amber-700' : 'text-emerald-700'),
+              bgColor: apiRisk.is_emergency ? 'bg-red-50' : (apiRisk.risk_level === 'Moderate Risk' ? 'bg-amber-50' : 'bg-emerald-50'),
+              borderColor: apiRisk.is_emergency ? 'border-red-300' : (apiRisk.risk_level === 'Moderate Risk' ? 'border-amber-300' : 'border-emerald-300'),
+              color: apiRisk.is_emergency ? '#991B1B' : (apiRisk.risk_level === 'Moderate Risk' ? '#F59E0B' : '#10B981')
+            });
+          }
+          return;
+        }
+      } catch (err) {
+        console.warn('API sync failed, using fallback:', err);
+      }
+      
+      // Fallback to local simulation if backend unavailable
+      const newPredictions = computeSimulatedPredictions(
+        currentAssessment.selectedSymptoms,
+        currentAssessment.selectedRegions
+      );
+      if (isMounted) {
+        setPredictions(newPredictions);
+        setRiskAssessment(computeRiskAssessment(currentAssessment.selectedSymptoms, newPredictions));
+      }
+    };
+
+    fetchRealPredictions();
     localStorage.setItem('agy_current_assessment', JSON.stringify(currentAssessment));
-  }, [currentAssessment.selectedSymptoms, currentAssessment.selectedRegions]);
+    return () => { isMounted = false; };
+  }, [currentAssessment.selectedSymptoms, currentAssessment.selectedRegions, currentAssessment.followUpAnswers]);
 
   // Persist storage helpers
   useEffect(() => {
@@ -302,7 +366,7 @@ export const HealthProvider = ({ children }) => {
     }));
   };
 
-  const saveCurrentAssessment = () => {
+  const saveCurrentAssessment = async () => {
     const topPred = predictions[0] || { name: 'Undetermined (General Malaise)', confidence: 60 };
     const newRecord = {
       id: `rec-${Date.now()}`,
@@ -318,11 +382,26 @@ export const HealthProvider = ({ children }) => {
       topPrediction: topPred.name,
       confidence: topPred.confidence,
       riskLevel: riskAssessment.level,
-      urgency: riskAssessment.badge,
+      urgency: riskAssessment.badge || riskAssessment.level,
       notes: currentAssessment.medicalBackground.additionalNotes || 'Self-assessment record.'
     };
 
     setAssessmentsHistory(prev => [newRecord, ...prev]);
+
+    // Also persist asynchronously to SQLite backend
+    try {
+      await saveAssessmentToDB({
+        patient_name: newRecord.patientName,
+        age: parseInt(newRecord.age) || 30,
+        gender: newRecord.gender,
+        reported_symptoms: newRecord.selectedSymptoms,
+        follow_up_answers: newRecord.followUpAnswers,
+        prediction_results: predictions,
+        risk_assessment: riskAssessment
+      });
+    } catch (e) {
+      console.warn('Backend SQLite save error (using local state fallback):', e);
+    }
 
     // Add notification
     const newNotif = {
@@ -338,8 +417,13 @@ export const HealthProvider = ({ children }) => {
     return newRecord;
   };
 
-  const deleteAssessmentRecord = (id) => {
+  const deleteAssessmentRecord = async (id) => {
     setAssessmentsHistory(prev => prev.filter(rec => rec.id !== id));
+    try {
+      await deleteAssessmentFromDB(id);
+    } catch (e) {
+      console.warn('Backend SQLite delete error:', e);
+    }
   };
 
   const loadAssessmentRecord = (record) => {
