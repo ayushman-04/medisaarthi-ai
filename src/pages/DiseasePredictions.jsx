@@ -28,7 +28,7 @@ import {
 
 export default function DiseasePredictions() {
   const navigate = useNavigate();
-  const { predictions, currentAssessment } = useHealth();
+  const { predictions, currentAssessment, t } = useHealth();
 
   const [selectedConditionModal, setSelectedConditionModal] = useState(null);
   const [compareList, setCompareList] = useState([]);
@@ -63,7 +63,7 @@ export default function DiseasePredictions() {
             </span>
           </div>
           <h1 className="text-xl sm:text-2xl font-extrabold text-navy mt-1">
-            Disease Predictions & Clinical Insights
+            {t?.predictions || 'Disease Predictions & Clinical Insights'}
           </h1>
           <p className="text-xs text-slate-500 mt-1 max-w-2xl leading-relaxed">
             Multi-hypothesis condition scoring matching your {currentAssessment.selectedSymptoms.length} reported symptoms against known clinical symptom vectors.

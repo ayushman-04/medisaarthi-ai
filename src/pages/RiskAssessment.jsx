@@ -17,7 +17,7 @@ import MedicalDisclaimer from '../components/common/MedicalDisclaimer';
 
 export default function RiskAssessment() {
   const navigate = useNavigate();
-  const { riskAssessment, currentAssessment, predictions } = useHealth();
+  const { riskAssessment, currentAssessment, predictions, t } = useHealth();
 
   const categories = [
     {
@@ -64,12 +64,12 @@ export default function RiskAssessment() {
         <div>
           <div className="flex items-center gap-2">
             <span className="text-[11px] font-bold uppercase tracking-wider text-rose-600 block">
-              Simulated Clinical Triage
+              MediSaarthi Clinical Safety Protocol
             </span>
             <span className="w-2 h-2 rounded-full bg-rose-500 animate-ping" />
           </div>
           <h1 className="text-xl sm:text-2xl font-extrabold text-navy mt-1">
-            Health Risk & Urgency Matrix
+            {t?.riskAssessment || 'Health Risk & Urgency Matrix'}
           </h1>
           <p className="text-xs text-slate-500 mt-1 max-w-2xl leading-relaxed">
             Rule-based urgency classification to help prioritize clinical follow-up based on your {currentAssessment.selectedSymptoms.length} reported symptoms.

@@ -38,8 +38,23 @@ const NAV_ITEMS = [
 ];
 
 export default function Sidebar({ isOpen, onClose }) {
-  const { userProfile, currentAssessment, healthScore } = useHealth();
+  const { userProfile, currentAssessment, healthScore, t } = useHealth();
   const navigate = useNavigate();
+
+  const localizedNavItems = [
+    { path: '/dashboard', label: t?.dashboard || 'Dashboard', icon: LayoutDashboard },
+    { path: '/symptom-checker', label: t?.symptomChecker || 'Symptom Checker', icon: Stethoscope, badge: 'Step 1' },
+    { path: '/body-map', label: t?.bodyMap || '3D Anatomical Map', icon: UserCheck, badge: '3D View' },
+    { path: '/follow-up-questions', label: t?.followUp || 'Adaptive Questions', icon: HelpCircle, badge: 'Step 2' },
+    { path: '/disease-predictions', label: t?.predictions || 'Condition Predictions', icon: Activity, badge: 'Step 3' },
+    { path: '/explainable-ai', label: t?.explainableAi || 'Model Explainability (XAI)', icon: BrainCircuit, badge: 'Insights' },
+    { path: '/risk-assessment', label: t?.riskAssessment || 'Safety & Triage Assessment', icon: ShieldAlert, badge: 'Safety' },
+    { path: '/health-reports', label: t?.healthReports || 'Clinical Report (PDF)', icon: FileText, badge: 'Doctor PDF' },
+    { path: '/health-history', label: t?.healthHistory || 'Assessment History', icon: History },
+    { path: '/ai-assistant', label: t?.aiAssistant || 'Medical Assistant Chat', icon: MessageSquareText },
+    { path: '/doctor-recommendations', label: t?.doctorRecommendations || 'Specialist Directory', icon: UserPlus },
+    { path: '/settings', label: t?.settings || 'Settings', icon: Settings },
+  ];
 
   return (
     <>
@@ -63,15 +78,17 @@ export default function Sidebar({ isOpen, onClose }) {
             onClick={() => { navigate('/dashboard'); onClose?.(); }}
             className="flex items-center gap-2.5 cursor-pointer"
           >
-            <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-navy to-teal flex items-center justify-center text-white shadow-md shadow-navy/20">
-              <Activity className="w-5 h-5" />
-            </div>
+            <img 
+              src="/medisaarthi-logo.png" 
+              alt="MediSaarthi" 
+              className="w-10 h-10 rounded-full object-cover shadow-md shadow-navy/20 border border-teal/30"
+            />
             <div>
               <span className="text-sm font-extrabold text-navy tracking-tight block">
-                MediSaarthi AI
+                {t?.appName || 'MediSaarthi AI'}
               </span>
               <span className="text-[10px] text-teal font-semibold tracking-wide block uppercase">
-                CSE Major Project
+                {t?.appSubtitle || 'Decision Support Assistant'}
               </span>
             </div>
           </div>
@@ -101,7 +118,7 @@ export default function Sidebar({ isOpen, onClose }) {
 
         {/* Navigation list */}
         <nav className="flex-1 overflow-y-auto px-3 py-3 space-y-1">
-          {NAV_ITEMS.map((item) => {
+          {localizedNavItems.map((item) => {
             const Icon = item.icon;
             return (
               <NavLink

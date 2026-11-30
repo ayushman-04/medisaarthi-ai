@@ -25,7 +25,7 @@ import {
 } from 'recharts';
 
 export default function ExplainableAI() {
-  const { predictions, currentAssessment } = useHealth();
+  const { predictions, currentAssessment, t } = useHealth();
   const [selectedDiseaseId, setSelectedDiseaseId] = useState(
     predictions[0]?.id || 'd1'
   );
@@ -55,7 +55,7 @@ export default function ExplainableAI() {
             </span>
           </div>
           <h1 className="text-xl sm:text-2xl font-extrabold text-navy mt-1">
-            Explainable AI (XAI) & Feature Importance
+            {t?.explainableAi || 'Explainable AI (XAI) & Feature Importance'}
           </h1>
           <p className="text-xs text-slate-500 mt-1 max-w-2xl leading-relaxed">
             Unpack how predictive algorithms weigh individual symptoms. Positive contributions drive suspicion toward the condition, while negative values reduce its likelihood.

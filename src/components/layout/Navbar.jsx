@@ -22,12 +22,16 @@ export default function Navbar({ onToggleSidebar, isSidebarOpen }) {
     markAllNotificationsRead, 
     language, 
     setLanguage,
+    textSize,
+    setTextSize,
+    t,
     currentAssessment
   } = useHealth();
   const navigate = useNavigate();
 
   const [showNotifications, setShowNotifications] = useState(false);
   const [showLangMenu, setShowLangMenu] = useState(false);
+  const [showTextMenu, setShowTextMenu] = useState(false);
   const [showUserMenu, setShowUserMenu] = useState(false);
 
   const unreadCount = notifications.filter(n => !n.read).length;
@@ -49,9 +53,11 @@ export default function Navbar({ onToggleSidebar, isSidebarOpen }) {
             onClick={() => navigate('/dashboard')}
             className="flex items-center gap-2.5 cursor-pointer group"
           >
-            <div className="w-9 h-9 rounded-xl bg-gradient-to-tr from-navy via-medical to-teal flex items-center justify-center text-white shadow-md shadow-navy/20 group-hover:scale-105 transition-transform">
-              <Activity className="w-5 h-5" />
-            </div>
+            <img 
+              src="/medisaarthi-logo.png" 
+              alt="MediSaarthi Logo" 
+              className="w-10 h-10 rounded-full object-cover shadow-md shadow-navy/20 group-hover:scale-105 transition-transform border border-teal/30"
+            />
             <div className="hidden sm:block">
               <span className="text-sm font-extrabold tracking-tight text-navy flex items-center gap-1.5">
                 MediSaarthi AI
@@ -80,8 +86,54 @@ export default function Navbar({ onToggleSidebar, isSidebarOpen }) {
           </button>
         </div>
 
-        {/* Right Action Icons: Language, Notifications, User */}
+        {/* Right Action Icons: Language, Text Size, Notifications, User */}
         <div className="flex items-center gap-2 sm:gap-3">
+          {/* Accessible Text Size Button */}
+          <div className="relative">
+            <button
+              onClick={() => {
+                setShowTextMenu(!showTextMenu);
+                setShowLangMenu(false);
+                setShowNotifications(false);
+                setShowUserMenu(false);
+              }}
+              className="flex items-center gap-1 px-2.5 py-1.5 rounded-xl text-xs font-bold text-slate-600 hover:text-navy hover:bg-slate-100 border border-slate-200 transition-all"
+              title="Adjust Font Size"
+            >
+              <span className="font-serif">A</span>
+              <span className="font-serif text-sm">A</span>
+            </button>
+
+            {showTextMenu && (
+              <div className="absolute right-0 mt-2 w-44 bg-white rounded-2xl shadow-xl border border-slate-100 py-2 z-40 animate-in fade-in zoom-in-95">
+                <div className="px-3 py-1 text-[10px] font-bold uppercase text-slate-400">
+                  {t?.textSize || 'Text Size'}
+                </div>
+                <button
+                  onClick={() => { setTextSize('normal'); setShowTextMenu(false); }}
+                  className={`w-full px-3.5 py-1.5 text-left text-xs font-medium flex items-center justify-between ${textSize === 'normal' ? 'bg-blue-50 text-navy font-bold' : 'text-slate-600 hover:bg-slate-50'}`}
+                >
+                  <span>{t?.normalText || 'Normal (Default)'}</span>
+                  {textSize === 'normal' && <Check className="w-3.5 h-3.5 text-teal" />}
+                </button>
+                <button
+                  onClick={() => { setTextSize('large'); setShowTextMenu(false); }}
+                  className={`w-full px-3.5 py-1.5 text-left text-xs font-medium flex items-center justify-between ${textSize === 'large' ? 'bg-blue-50 text-navy font-bold' : 'text-slate-600 hover:bg-slate-50'}`}
+                >
+                  <span className="text-sm">{t?.largeText || 'Large (+12%)'}</span>
+                  {textSize === 'large' && <Check className="w-3.5 h-3.5 text-teal" />}
+                </button>
+                <button
+                  onClick={() => { setTextSize('xl'); setShowTextMenu(false); }}
+                  className={`w-full px-3.5 py-1.5 text-left text-xs font-medium flex items-center justify-between ${textSize === 'xl' ? 'bg-blue-50 text-navy font-bold' : 'text-slate-600 hover:bg-slate-50'}`}
+                >
+                  <span className="text-base">{t?.extraLargeText || 'X-Large (+25%)'}</span>
+                  {textSize === 'xl' && <Check className="w-3.5 h-3.5 text-teal" />}
+                </button>
+              </div>
+            )}
+          </div>
+
           {/* Language Selector */}
           <div className="relative">
             <button

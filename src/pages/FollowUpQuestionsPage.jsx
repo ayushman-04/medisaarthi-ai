@@ -16,7 +16,7 @@ import {
 
 export default function FollowUpQuestionsPage() {
   const navigate = useNavigate();
-  const { currentAssessment, setFollowUpAnswer } = useHealth();
+  const { currentAssessment, setFollowUpAnswer, t } = useHealth();
 
   const [questions, setQuestions] = useState(() => getQuestionsForSymptoms(currentAssessment.selectedSymptoms));
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -75,14 +75,14 @@ export default function FollowUpQuestionsPage() {
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 border-b border-slate-100">
           <div>
             <span className="text-[11px] font-bold uppercase tracking-wider text-teal block">
-              Adaptive Clinical Follow-Up
+              MediSaarthi Clinical Engine
             </span>
             <h1 className="text-xl sm:text-2xl font-extrabold text-navy mt-0.5">
-              AI Follow-Up Questionnaire
+              {t?.followUp || 'AI Follow-Up Questionnaire'}
             </h1>
           </div>
           <span className="text-xs font-bold px-3 py-1.5 bg-medical-light text-navy rounded-xl border border-medical/20">
-            Question {currentIndex + 1} of {questions.length}
+            {t?.step || 'Question'} {currentIndex + 1} {t?.of || 'of'} {questions.length}
           </span>
         </div>
 

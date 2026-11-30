@@ -49,7 +49,8 @@ export default function Dashboard() {
     assessmentsHistory, 
     predictions, 
     riskAssessment, 
-    healthScore 
+    healthScore,
+    t
   } = useHealth();
 
   const currentDate = new Date().toLocaleDateString('en-US', {
@@ -96,14 +97,14 @@ export default function Dashboard() {
               className="px-4 py-2.5 rounded-xl bg-teal hover:bg-teal-hover text-white text-xs font-bold shadow-md flex items-center gap-2 transition-all hover:scale-105"
             >
               <Stethoscope className="w-4 h-4" />
-              <span>Start Symptom Check</span>
+              <span>{t?.startAssessment || 'Start Symptom Check'}</span>
             </button>
             <button
               onClick={() => navigate('/body-map')}
               className="px-4 py-2.5 rounded-xl bg-white/15 hover:bg-white/25 text-white text-xs font-semibold backdrop-blur-md border border-white/20 flex items-center gap-2 transition-all"
             >
               <UserCheck className="w-4 h-4 text-teal-light" />
-              <span>3D Body Map</span>
+              <span>{t?.bodyMap || '3D Body Map'}</span>
             </button>
           </div>
         </div>

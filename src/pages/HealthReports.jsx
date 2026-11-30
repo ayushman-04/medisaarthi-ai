@@ -18,7 +18,7 @@ import {
 } from 'lucide-react';
 
 export default function HealthReports() {
-  const { currentAssessment, predictions, riskAssessment, userProfile, saveCurrentAssessment } = useHealth();
+  const { currentAssessment, predictions, riskAssessment, userProfile, saveCurrentAssessment, t } = useHealth();
   const reportRef = useRef();
 
   const formattedDate = new Date().toLocaleDateString('en-US', {
@@ -219,7 +219,7 @@ export default function HealthReports() {
             className="px-4 py-2 rounded-xl bg-teal hover:bg-teal-hover text-white text-xs font-bold flex items-center gap-2 shadow-md shadow-teal/20 transition-all hover:scale-105"
           >
             <Download className="w-4 h-4" />
-            <span>{isGeneratingServerPDF ? 'Generating...' : 'Download Doctor PDF'}</span>
+            <span>{isGeneratingServerPDF ? 'Generating...' : (t?.downloadPdf || 'Download Doctor PDF')}</span>
           </button>
         </div>
       </div>
