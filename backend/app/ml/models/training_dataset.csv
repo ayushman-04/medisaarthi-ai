@@ -1,0 +1,1601 @@
+abdominal pain,chest discomfort,cough,diarrhea,dizziness,fatigue,fever,headache,heart palpitations,joint pain,loss of appetite,loss of taste or smell,muscle aches,nausea,neck stiffness,runny nose,shortness of breath,sore throat,vomiting,wheezing,disease
+0,0,1,0,0,1,1,0,0,0,0,1,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,0,0,0,0,0,0,0,1,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,1,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,0,1,0,0,0,0,0,0,1,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,1,0,1,1,0,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,1,1,1,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,0,1,0,0,1,1,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,0,0,1,0,1,0,1,1,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,1,1,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,0,1,1,0,0,1,0,0,0,0,1,0,1,0,1,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,0,0,1,0,0,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,0,0,0,0,0,0,1,0,0,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,0,1,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,1,1,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+1,0,0,0,0,1,0,1,0,0,0,0,0,0,0,1,0,1,1,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,1,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,1,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,0,0,0,0,1,0,1,1,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,0,1,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+1,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,1,1,0,0,1,1,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,1,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+1,0,1,0,0,1,0,1,0,0,0,0,0,0,0,1,1,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,0,1,1,0,0,0,0,0,0,0,1,1,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,0,1,1,0,1,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,1,0,1,1,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,0,0,0,1,1,0,0,1,0,0,0,0,0,1,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,0,0,0,0,1,1,0,1,0,0,0,0,0,1,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,0,0,0,1,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,1,1,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,1,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,1,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,0,0,0,0,0,1,1,0,1,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,0,0,1,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,0,1,1,0,0,0,0,1,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,1,0,1,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,0,1,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,1,1,1,1,0,1,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,1,0,0,0,0,0,1,0,0,1,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,0,1,0,0,1,1,1,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,0,0,0,0,1,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,1,0,0,0,0,0,1,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,0,0,0,0,0,1,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,0,0,0,1,1,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+1,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,1,0,0,0,0,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,0,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,0,1,1,0,0,0,1,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,0,1,1,1,0,0,0,0,0,1,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,0,1,1,0,0,1,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,0,1,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,0,1,1,1,0,0,0,0,0,0,1,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+1,0,1,0,0,1,1,1,0,0,0,0,0,0,0,0,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,0,0,0,0,1,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,0,1,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,0,0,0,1,1,1,0,0,0,0,0,0,1,0,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,0,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+1,0,1,0,0,1,0,1,0,0,1,0,0,0,0,1,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,0,0,0,0,1,0,1,0,1,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,1,1,0,0,1,1,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,0,0,1,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,1,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,1,0,0,0,1,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,0,1,0,0,0,0,1,0,0,1,0,1,1,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,1,0,0,1,0,1,1,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,0,0,0,1,0,1,0,0,0,0,1,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+1,0,1,0,0,1,1,1,0,0,0,0,0,0,0,0,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+1,0,1,0,0,1,1,0,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,0,0,0,1,0,1,0,0,0,1,0,0,0,1,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,1,0,1,0,1,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,0,1,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+1,0,1,0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,1,1,0,1,1,1,1,0,0,0,0,0,1,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+1,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,1,0,0,0,0,1,0,1,1,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,0,0,0,0,0,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,1,1,0,0,1,0,1,0,0,0,1,0,0,0,1,0,1,0,1,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,0,1,1,0,1,0,0,0,0,1,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,1,0,1,0,1,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,0,0,0,0,0,0,1,1,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+1,0,0,0,0,1,1,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,1,1,0,0,1,0,1,0,0,0,0,0,0,0,1,0,0,0,1,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,0,0,1,0,0,0,0,0,1,0,1,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,0,1,1,0,0,0,0,0,0,1,1,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,1,1,0,0,1,1,0,0,0,1,0,0,0,0,1,0,1,1,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,0,0,0,1,1,1,0,0,0,0,1,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,1,1,0,0,1,0,1,0,1,0,0,0,0,0,1,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,1,0,0,0,0,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,1,0,0,0,1,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,1,1,0,0,1,0,1,0,0,0,0,0,0,1,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,1,1,1,1,0,0,0,0,0,0,0,1,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,0,0,1,1,1,1,0,1,0,0,0,0,0,0,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,1,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,0,1,0,0,0,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,0,1,0,0,0,1,0,0,0,0,0,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,1,0,0,0,1,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,0,1,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,0,1,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,0,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,1,0,0,1,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,1,1,0,1,0,0,0,0,0,1,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,0,0,0,0,1,1,0,0,1,0,0,0,0,1,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,1,0,0,0,1,0,1,0,0,1,0,0,0,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,1,0,0,1,0,0,0,0,0,0,0,1,1,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+1,0,1,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,1,1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,1,0,0,1,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,1,1,0,0,0,1,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,0,1,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,1,1,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,1,1,0,0,1,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,1,0,1,0,0,Upper Respiratory Tract Infection (Common Cold / Viral Rhinitis)
+1,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+1,1,1,0,0,1,0,0,0,1,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,0,0,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,0,1,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,1,0,1,Acute Bronchitis
+0,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,1,0,0,1,Acute Bronchitis
+1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,Acute Bronchitis
+0,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,1,0,1,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,1,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,Acute Bronchitis
+0,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,1,Acute Bronchitis
+0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,0,1,1,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,Acute Bronchitis
+0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,Acute Bronchitis
+0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,Acute Bronchitis
+0,1,1,0,0,1,1,1,0,1,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,0,1,0,0,0,1,0,0,1,1,0,0,1,0,0,1,0,0,1,Acute Bronchitis
+0,0,1,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,0,0,0,0,1,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,1,0,Acute Bronchitis
+0,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,0,1,0,0,1,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,Acute Bronchitis
+0,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,1,1,0,0,0,0,0,0,0,0,0,1,0,1,Acute Bronchitis
+0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,Acute Bronchitis
+0,0,1,0,1,1,1,0,0,0,0,1,0,1,0,0,0,0,0,1,Acute Bronchitis
+0,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,1,0,1,1,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,1,0,0,0,0,1,0,1,1,Acute Bronchitis
+0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,1,1,0,0,Acute Bronchitis
+0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,Acute Bronchitis
+0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,Acute Bronchitis
+1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,0,1,0,0,1,0,0,0,0,1,0,1,0,0,0,0,0,1,1,Acute Bronchitis
+0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,0,1,0,0,1,1,1,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,0,1,0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,Acute Bronchitis
+0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,Acute Bronchitis
+0,1,1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,1,1,0,0,0,Acute Bronchitis
+0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,1,0,0,1,Acute Bronchitis
+0,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,1,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,1,Acute Bronchitis
+0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,1,0,0,1,Acute Bronchitis
+0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,Acute Bronchitis
+0,0,1,0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,1,Acute Bronchitis
+0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,Acute Bronchitis
+0,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,0,0,0,1,1,1,0,0,1,Acute Bronchitis
+0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,Acute Bronchitis
+0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,Acute Bronchitis
+0,1,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,1,0,1,Acute Bronchitis
+0,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,0,0,1,0,0,0,1,0,1,Acute Bronchitis
+0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,Acute Bronchitis
+0,1,1,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,1,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,Acute Bronchitis
+0,1,1,0,0,1,0,0,0,1,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,0,0,0,0,1,1,0,0,0,1,0,0,0,1,0,0,0,0,1,Acute Bronchitis
+0,0,1,0,0,1,1,0,0,0,0,1,1,0,0,0,1,0,0,0,Acute Bronchitis
+0,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,1,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,Acute Bronchitis
+0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,Acute Bronchitis
+1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,0,0,0,0,1,0,0,0,0,0,1,0,0,0,Acute Bronchitis
+0,1,1,0,0,1,1,1,0,0,0,1,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,0,0,0,1,1,0,0,0,1,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,1,Acute Bronchitis
+0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,0,1,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,Acute Bronchitis
+0,1,0,0,0,1,1,0,1,0,0,0,0,0,0,0,1,0,0,0,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,0,1,0,0,1,1,0,0,1,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,0,1,0,0,1,1,0,0,0,0,0,0,1,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,1,1,Acute Bronchitis
+0,0,0,0,0,1,1,0,0,1,0,0,0,0,0,0,1,0,0,0,Acute Bronchitis
+0,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,0,1,0,0,0,1,1,0,0,Acute Bronchitis
+0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,Acute Bronchitis
+0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,0,0,0,1,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,0,0,0,1,0,1,0,0,1,Acute Bronchitis
+0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,Acute Bronchitis
+0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,1,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,0,0,0,0,0,0,0,0,1,0,1,0,0,0,Acute Bronchitis
+0,1,1,1,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,Acute Bronchitis
+0,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,Acute Bronchitis
+0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,1,Acute Bronchitis
+0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,Acute Bronchitis
+0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,0,0,0,1,0,0,1,0,0,0,0,1,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,1,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,Acute Bronchitis
+0,1,1,0,0,1,1,0,1,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,Acute Bronchitis
+0,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,Acute Bronchitis
+0,1,0,0,0,1,0,0,0,1,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,0,1,0,1,0,0,0,0,0,0,0,1,0,0,0,Acute Bronchitis
+0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,1,Acute Bronchitis
+0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,1,1,Acute Bronchitis
+0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,1,0,0,0,0,0,1,0,0,0,Acute Bronchitis
+0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,1,1,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,Acute Bronchitis
+0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,1,0,1,0,1,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,Acute Bronchitis
+0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,Acute Bronchitis
+0,0,1,0,0,1,1,0,1,0,0,1,0,0,0,0,1,0,0,0,Acute Bronchitis
+0,1,1,0,0,1,1,1,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,Acute Bronchitis
+0,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,Acute Bronchitis
+0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,Acute Bronchitis
+0,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,1,Acute Bronchitis
+0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,1,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,1,Acute Bronchitis
+0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,1,Acute Bronchitis
+0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,1,1,Acute Bronchitis
+0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,1,0,1,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,1,1,0,1,Acute Bronchitis
+0,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,1,1,Acute Bronchitis
+0,1,1,0,0,1,1,1,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Acute Bronchitis
+0,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,1,0,1,0,Acute Bronchitis
+0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,Acute Bronchitis
+0,0,0,0,1,1,0,0,1,1,0,0,0,0,1,0,0,0,1,0,Tension-Type Headache & Cervical Strain
+1,0,0,0,1,1,1,1,0,0,0,0,1,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,1,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,1,0,0,1,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,1,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,0,0,1,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,0,1,0,1,0,0,0,0,0,1,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,0,1,0,1,0,1,0,0,0,0,0,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,1,1,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,1,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,1,1,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,0,1,0,0,0,0,0,0,1,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,0,1,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,1,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,1,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,1,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0,1,Tension-Type Headache & Cervical Strain
+0,1,0,1,1,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,0,0,1,0,0,0,0,0,0,1,0,0,1,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,0,0,0,0,0,1,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,1,0,0,0,0,0,0,1,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,0,1,1,0,1,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,0,0,0,0,1,0,0,1,0,0,1,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,1,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,1,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,1,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+1,0,0,0,1,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,1,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,1,1,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,1,1,0,0,0,0,1,0,0,0,0,0,1,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,1,0,0,0,0,0,1,0,0,1,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,1,0,0,0,0,0,0,1,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,1,0,1,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,1,0,1,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,1,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,1,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,1,0,0,1,1,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,1,0,0,1,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,1,0,1,0,0,0,1,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,1,0,0,1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,1,0,1,1,0,1,0,1,0,0,1,0,1,0,0,0,1,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,1,0,0,1,0,1,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,1,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,1,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,1,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,0,0,1,0,0,0,1,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,1,0,0,1,0,0,1,0,1,0,0,1,0,0,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,1,0,0,0,1,0,0,0,0,0,0,1,0,1,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,1,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0,1,Tension-Type Headache & Cervical Strain
+0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,1,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,1,1,0,0,0,1,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,1,0,1,1,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+1,0,0,0,1,1,0,1,0,0,1,0,0,0,1,0,0,0,0,1,Tension-Type Headache & Cervical Strain
+0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,0,1,0,1,0,1,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,0,1,0,1,0,0,0,0,0,1,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,1,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,1,1,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,1,0,0,0,1,0,1,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,0,1,0,1,0,0,0,0,0,0,1,0,1,0,1,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,1,1,1,0,1,0,0,0,1,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,1,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,1,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,0,0,1,0,0,0,0,0,1,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,1,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,Tension-Type Headache & Cervical Strain
+0,0,0,0,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+1,0,0,0,1,1,0,1,0,0,0,0,1,0,0,1,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,1,0,1,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,1,0,0,0,0,1,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+1,0,0,1,1,1,1,1,0,0,0,0,0,0,1,1,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,1,0,0,0,0,0,1,1,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,1,0,0,0,0,1,0,0,1,0,0,0,1,1,Tension-Type Headache & Cervical Strain
+1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,1,0,0,0,1,0,1,0,1,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,1,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,1,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,1,0,0,1,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,1,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,1,0,0,0,0,1,0,0,0,0,0,0,1,0,1,1,0,0,Tension-Type Headache & Cervical Strain
+1,0,0,0,1,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,1,0,0,0,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,1,0,1,1,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,1,0,0,0,0,0,0,1,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,1,1,0,0,1,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,1,0,0,0,1,0,0,0,0,0,1,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,0,0,1,0,0,0,0,0,0,1,0,1,0,1,0,Tension-Type Headache & Cervical Strain
+0,1,0,0,1,1,0,0,0,0,0,0,1,1,1,1,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,1,1,0,0,1,0,0,0,0,0,1,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,Tension-Type Headache & Cervical Strain
+0,1,0,0,1,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+1,0,0,1,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,0,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+0,0,0,1,1,1,0,1,0,1,0,0,0,0,1,0,0,0,0,0,Tension-Type Headache & Cervical Strain
+1,0,0,1,0,1,1,0,0,0,1,0,0,0,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,1,0,1,0,1,0,0,0,0,1,0,0,1,0,0,0,1,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,1,0,1,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Acute Viral Gastroenteritis
+1,0,0,0,0,1,1,0,0,0,0,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+0,0,0,1,0,1,0,0,0,0,0,0,0,1,1,0,0,0,1,0,Acute Viral Gastroenteritis
+0,0,1,1,0,0,1,0,0,1,0,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Acute Viral Gastroenteritis
+0,0,0,1,0,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,1,0,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,1,0,0,0,1,0,0,0,0,1,0,0,1,1,0,0,0,1,0,Acute Viral Gastroenteritis
+1,1,0,1,0,0,0,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,1,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,0,0,0,1,0,0,0,1,1,0,Acute Viral Gastroenteritis
+1,1,0,1,0,1,1,0,0,0,0,0,1,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,1,1,0,0,1,0,1,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,1,0,1,1,0,0,0,0,0,Acute Viral Gastroenteritis
+1,0,1,1,0,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,1,0,0,0,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,0,1,1,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,0,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,1,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,0,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Acute Viral Gastroenteritis
+1,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+0,0,0,1,0,0,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,0,0,1,1,0,0,0,1,0,1,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+0,0,0,1,0,1,1,0,0,0,1,0,0,0,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,1,0,0,0,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,1,0,1,0,0,0,0,0,0,Acute Viral Gastroenteritis
+1,0,0,1,0,0,1,0,0,0,1,1,0,1,1,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+0,0,0,0,0,1,1,0,0,0,0,1,0,1,0,0,0,1,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,0,0,1,1,0,1,0,1,0,0,1,1,0,0,0,0,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,0,0,1,1,0,0,0,0,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+0,0,0,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,Acute Viral Gastroenteritis
+1,0,0,0,0,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,0,0,0,0,0,1,0,0,1,1,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+0,0,0,1,0,0,1,0,0,0,1,0,0,1,0,0,1,0,0,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,0,0,0,1,0,0,0,0,1,1,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,0,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,1,1,1,0,0,0,1,0,0,1,1,0,0,1,0,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,0,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,0,0,0,1,0,1,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,0,0,0,1,0,0,0,1,0,0,1,0,0,0,0,0,1,Acute Viral Gastroenteritis
+0,0,0,1,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,0,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+0,0,0,0,0,1,1,0,0,0,0,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,1,1,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,0,0,0,0,0,0,1,1,1,1,0,0,0,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,0,0,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,1,0,0,0,0,1,1,Acute Viral Gastroenteritis
+1,0,0,1,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,0,0,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+0,0,0,0,0,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,0,1,0,0,0,1,1,0,1,0,0,0,0,0,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,1,0,0,1,0,1,0,Acute Viral Gastroenteritis
+0,1,1,0,0,0,1,0,0,0,1,1,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,0,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,0,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,1,0,0,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+0,0,0,1,0,1,1,0,0,0,1,0,0,0,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,0,0,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,0,0,0,1,0,0,0,1,0,0,Acute Viral Gastroenteritis
+0,0,0,1,0,0,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,0,0,0,0,1,0,0,0,0,0,0,1,0,0,Acute Viral Gastroenteritis
+0,0,0,1,0,1,1,0,0,0,0,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,0,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,1,0,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,1,0,0,0,1,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,0,0,0,0,0,1,0,0,1,0,Acute Viral Gastroenteritis
+0,0,0,1,0,1,1,0,0,0,1,0,0,1,0,0,0,0,0,0,Acute Viral Gastroenteritis
+1,0,0,1,1,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,0,0,0,0,0,1,1,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,Acute Viral Gastroenteritis
+1,0,0,1,0,0,0,0,0,1,1,0,0,1,0,0,0,0,0,0,Acute Viral Gastroenteritis
+0,0,0,1,0,1,1,0,0,0,1,0,0,0,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,0,0,0,1,0,0,0,1,0,0,1,0,0,1,0,0,0,Acute Viral Gastroenteritis
+1,1,0,1,0,1,1,0,0,0,1,0,0,1,0,0,0,0,0,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Acute Viral Gastroenteritis
+1,0,0,0,0,1,1,0,0,0,1,0,0,1,0,0,0,0,0,0,Acute Viral Gastroenteritis
+1,0,0,0,0,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,0,1,0,0,1,0,0,1,1,1,0,0,0,1,0,Acute Viral Gastroenteritis
+0,0,0,1,0,1,0,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,0,0,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+0,0,0,0,0,1,1,0,0,0,0,1,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,0,0,1,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+0,0,0,1,0,1,0,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,Acute Viral Gastroenteritis
+1,1,1,0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,1,0,0,1,0,0,0,Acute Viral Gastroenteritis
+1,0,0,1,0,0,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,0,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,0,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,0,1,0,0,0,1,0,0,1,0,0,0,0,0,0,Acute Viral Gastroenteritis
+1,0,0,1,1,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,0,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,0,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,0,0,1,1,0,0,0,0,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+0,0,0,1,0,1,1,0,0,0,1,1,0,0,0,1,0,0,0,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,1,0,0,0,1,1,0,0,0,0,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,1,0,1,0,1,1,0,Acute Viral Gastroenteritis
+1,0,1,1,0,1,0,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,1,0,1,0,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,1,0,0,0,0,0,1,0,0,0,0,0,0,Acute Viral Gastroenteritis
+1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,0,1,0,0,0,1,1,0,0,0,1,1,0,1,0,Acute Viral Gastroenteritis
+1,0,0,0,0,0,1,0,0,0,1,0,0,1,0,0,0,0,0,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,0,0,0,1,0,0,0,1,0,0,Acute Viral Gastroenteritis
+1,0,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,1,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,1,0,0,1,0,1,0,Acute Viral Gastroenteritis
+0,0,0,1,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Acute Viral Gastroenteritis
+1,0,1,1,0,1,1,0,1,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,1,1,0,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+0,0,0,1,0,1,1,0,0,0,1,0,0,0,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,1,0,1,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,0,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,1,1,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,0,1,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+0,0,0,1,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Acute Viral Gastroenteritis
+0,0,0,1,0,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,1,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,0,1,1,1,0,0,0,0,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,1,0,0,1,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,0,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,1,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,1,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+0,0,0,1,0,1,1,0,0,1,0,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,1,0,0,0,0,0,1,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,0,0,1,1,0,0,0,1,0,0,1,0,0,0,0,0,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,1,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+0,0,0,1,0,1,1,0,1,0,1,0,0,1,0,0,0,0,0,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,0,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,0,0,1,1,0,0,0,0,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,0,0,0,1,0,1,0,0,0,0,Acute Viral Gastroenteritis
+1,0,0,0,0,1,1,0,0,0,1,0,0,1,0,0,0,1,0,0,Acute Viral Gastroenteritis
+1,0,0,0,0,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Acute Viral Gastroenteritis
+1,0,0,1,0,0,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,1,0,0,1,0,1,1,0,0,0,0,0,0,Acute Viral Gastroenteritis
+0,0,0,1,0,1,0,1,1,0,0,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,1,1,0,0,0,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,0,1,0,0,1,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,0,1,0,0,1,0,0,1,0,0,0,1,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,0,1,0,1,0,1,0,0,0,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,0,0,0,0,0,0,0,1,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,1,0,1,0,0,0,0,1,0,0,1,0,0,0,0,1,1,Acute Viral Gastroenteritis
+1,0,0,1,0,0,1,0,0,0,1,1,0,0,0,0,0,0,0,0,Acute Viral Gastroenteritis
+1,0,0,1,0,0,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,1,Acute Viral Gastroenteritis
+1,0,0,1,0,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,0,0,1,0,1,0,0,0,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+1,0,1,1,0,1,1,0,0,0,1,0,0,1,0,0,0,0,0,0,Acute Viral Gastroenteritis
+0,0,0,1,0,0,1,0,0,1,1,0,0,1,0,0,0,0,1,0,Acute Viral Gastroenteritis
+0,0,1,0,1,1,0,1,0,1,1,0,1,0,0,0,0,0,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,1,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,0,1,1,0,1,0,0,1,0,0,0,0,1,0,1,Influenza-Like Illness (Flu)
+0,0,1,0,0,0,1,0,0,0,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,1,0,1,0,1,1,0,1,0,0,0,0,0,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,1,0,0,1,0,0,0,0,0,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,1,1,1,0,0,1,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,0,0,0,1,0,0,1,0,0,1,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,1,1,1,0,1,0,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,1,1,0,0,1,1,1,0,1,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,0,1,1,1,1,1,0,0,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,1,1,0,0,1,1,0,1,0,0,0,1,0,1,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,0,1,1,1,1,1,0,0,0,0,0,0,0,0,1,Influenza-Like Illness (Flu)
+0,0,1,1,1,1,1,1,0,1,1,0,0,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,0,1,0,1,0,0,1,0,0,1,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,1,1,0,1,0,0,0,0,0,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,0,1,0,1,0,0,0,0,0,1,0,Influenza-Like Illness (Flu)
+0,0,1,1,0,1,1,1,0,1,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,0,1,0,0,1,1,0,1,0,0,0,0,0,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,0,1,0,1,0,0,0,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,1,0,0,0,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,1,0,1,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,0,1,1,0,1,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,0,0,0,1,0,0,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,0,0,0,1,1,0,1,1,0,0,0,1,0,1,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,0,0,0,1,0,0,1,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,1,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+1,0,1,0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,1,1,1,0,1,1,0,1,0,1,0,0,0,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,0,0,0,1,0,1,0,0,0,0,1,0,1,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,1,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,1,1,1,0,0,0,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,1,0,1,1,1,0,0,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,1,0,0,0,1,1,0,1,0,0,0,0,0,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,0,1,0,1,1,0,0,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,1,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,1,0,0,0,0,1,1,0,1,0,0,0,0,0,0,0,Influenza-Like Illness (Flu)
+0,1,1,0,0,0,1,0,0,1,0,0,0,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,0,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,1,1,0,0,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,0,1,0,0,0,1,0,0,0,0,0,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,0,1,0,1,0,0,0,0,1,0,1,Influenza-Like Illness (Flu)
+0,0,0,0,0,1,1,0,0,1,1,0,0,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,1,1,0,0,0,1,1,0,1,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,1,0,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,1,0,1,0,1,1,0,1,0,0,0,0,1,1,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,1,0,1,0,1,0,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,1,1,1,0,1,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,1,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,0,0,0,0,1,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,1,0,1,0,1,0,0,1,0,0,0,0,0,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,0,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,0,1,1,0,1,1,0,0,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,1,0,0,1,1,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,1,1,1,0,1,1,0,0,1,0,0,0,0,0,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,0,0,1,0,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,1,0,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,0,1,1,0,0,0,0,1,0,0,0,0,0,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,1,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,1,1,0,1,0,0,0,0,1,1,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,0,0,0,0,0,1,0,1,1,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+1,0,1,0,0,1,1,1,0,1,1,1,1,0,0,0,1,1,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,1,1,1,0,1,1,0,1,0,0,0,0,0,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,0,1,0,0,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,0,1,1,0,1,1,0,1,0,0,1,0,0,1,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,1,0,0,1,0,0,0,0,0,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,1,1,0,1,0,1,0,0,1,0,1,Influenza-Like Illness (Flu)
+0,0,0,0,0,1,1,1,0,1,0,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,0,1,0,1,0,0,0,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,1,0,1,0,1,0,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,0,1,1,0,0,1,0,1,0,0,0,0,0,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,1,1,0,0,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+1,0,1,0,0,1,1,1,0,1,1,0,0,1,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,0,1,0,0,1,0,0,0,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,1,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,0,1,0,0,1,1,0,1,0,0,0,0,0,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,1,1,1,0,1,0,0,0,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,0,1,1,0,1,0,0,0,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,0,0,0,0,0,1,1,0,0,0,0,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,1,1,0,1,0,1,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,1,0,0,1,1,1,0,0,0,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,0,1,1,1,0,0,0,1,1,0,0,0,0,0,0,Influenza-Like Illness (Flu)
+0,0,1,1,0,0,0,1,0,0,1,0,1,0,0,0,0,0,1,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,0,1,0,1,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,1,1,0,0,1,0,1,0,0,0,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,1,0,0,0,1,1,0,1,0,0,0,0,0,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,0,0,1,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,1,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+1,1,1,0,0,1,1,1,0,1,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,1,1,0,1,1,1,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,1,0,0,0,1,1,0,0,1,0,0,1,0,0,0,0,1,0,1,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,1,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,0,0,1,0,0,1,0,0,0,0,0,1,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,0,0,1,0,1,1,0,1,0,0,0,0,0,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,1,1,1,0,0,0,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,1,1,1,0,0,1,1,0,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,0,1,0,0,1,0,0,0,0,0,0,0,0,1,Influenza-Like Illness (Flu)
+1,1,1,0,1,0,0,1,0,1,1,0,1,0,0,0,0,1,1,0,Influenza-Like Illness (Flu)
+0,0,1,1,0,1,1,1,0,0,1,0,0,0,1,0,0,0,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,1,1,0,1,1,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,1,1,1,1,0,1,1,0,1,0,0,0,0,0,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,0,0,1,0,1,1,0,1,0,0,0,0,0,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,1,1,1,0,1,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,0,1,1,0,0,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,0,1,0,1,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,0,0,1,0,1,1,0,1,0,0,0,1,0,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,0,0,1,0,0,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,0,0,1,0,1,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,0,1,0,1,0,1,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,0,0,1,0,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,0,1,0,1,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,1,0,0,1,0,0,0,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+1,1,1,0,0,1,1,1,0,1,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,1,1,1,0,0,1,0,1,0,0,1,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,1,1,0,1,0,1,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,1,Influenza-Like Illness (Flu)
+1,0,1,0,0,1,1,1,0,1,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,1,1,1,0,1,1,0,0,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,1,1,0,0,0,1,0,1,0,1,0,0,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,1,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,1,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,0,1,1,0,1,0,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,1,0,0,0,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,0,0,1,1,0,0,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,0,1,1,0,1,1,0,1,0,0,0,0,0,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Influenza-Like Illness (Flu)
+1,0,1,0,0,1,1,1,0,1,1,0,1,0,0,0,0,0,0,0,Influenza-Like Illness (Flu)
+0,0,0,1,0,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,1,0,1,0,0,0,0,1,1,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,0,1,0,0,1,0,0,0,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,0,1,0,1,0,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,0,1,0,0,1,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,0,0,1,0,0,0,1,1,0,0,0,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,0,0,0,0,1,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,0,1,0,0,1,1,0,1,0,0,0,0,0,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,1,1,1,0,1,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,1,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,1,0,0,0,1,0,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,0,1,0,0,1,1,0,1,0,0,0,0,0,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,1,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,0,0,1,0,1,0,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,1,1,1,0,1,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,1,0,1,0,1,0,0,0,0,0,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,1,0,1,1,0,1,0,0,1,0,0,0,0,0,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,0,0,1,1,0,0,1,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,1,1,0,1,0,0,1,0,1,1,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,0,1,1,0,0,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,1,1,0,1,0,0,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,1,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,1,0,1,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,1,1,1,0,1,1,0,1,1,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+1,1,1,0,0,0,1,1,0,1,0,0,1,0,0,0,0,0,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,0,0,1,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,1,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,0,1,0,1,1,0,1,1,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,1,1,0,0,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+1,0,1,0,0,1,1,1,0,1,1,0,1,0,0,0,0,1,0,1,Influenza-Like Illness (Flu)
+1,1,1,0,0,1,1,1,1,1,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,0,1,1,0,1,1,0,0,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,1,0,0,0,0,0,0,0,0,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,1,0,0,0,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,0,0,1,0,1,0,0,0,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,1,1,0,1,0,0,0,1,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,0,0,0,0,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,1,1,0,1,0,0,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,0,1,1,0,1,1,0,0,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,1,1,0,1,0,0,0,0,0,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,1,1,1,0,0,1,0,1,0,0,0,0,0,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,0,0,1,0,0,1,0,1,0,0,1,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,0,0,1,0,1,0,1,1,0,0,1,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,1,0,0,0,1,1,0,0,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,1,1,0,1,1,0,1,0,0,1,0,0,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,1,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,1,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,1,0,0,1,0,0,0,0,1,0,1,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,0,0,0,1,1,0,0,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,0,1,0,1,1,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,0,0,0,0,1,0,0,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,1,1,0,1,0,0,0,1,1,1,0,Influenza-Like Illness (Flu)
+0,0,0,0,0,0,1,1,0,0,1,0,1,0,0,0,0,0,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,1,1,0,1,1,1,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,0,0,0,1,0,0,1,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,1,0,0,1,0,0,0,1,1,0,0,0,0,0,0,1,0,0,Influenza-Like Illness (Flu)
+0,0,0,1,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,0,1,0,Migraine without Aura
+0,0,0,0,1,0,0,1,0,0,1,0,0,0,0,0,0,0,1,0,Migraine without Aura
+0,0,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,0,0,0,1,0,0,1,0,0,0,0,0,1,Migraine without Aura
+0,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,0,1,0,1,0,0,1,0,0,1,0,0,0,0,1,0,Migraine without Aura
+0,0,1,0,0,1,0,1,0,0,0,0,0,1,0,0,0,0,1,0,Migraine without Aura
+0,0,0,0,1,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,0,0,1,0,0,1,0,0,1,0,0,0,0,0,1,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,0,1,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,1,1,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,0,0,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,1,0,0,0,1,0,1,0,0,1,0,0,0,0,1,0,0,0,0,Migraine without Aura
+0,1,0,0,1,1,0,1,0,0,1,0,1,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,0,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,0,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,1,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,0,1,0,1,0,0,1,0,1,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,0,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,Migraine without Aura
+0,0,1,0,1,1,0,1,0,1,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,0,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,Migraine without Aura
+0,0,1,0,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,0,0,0,1,0,0,1,0,1,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,1,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0,1,Migraine without Aura
+0,0,0,0,0,1,0,1,0,0,1,0,1,0,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,1,1,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,0,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,1,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,0,0,0,1,0,0,0,1,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,0,0,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,0,1,0,Migraine without Aura
+0,0,0,0,0,0,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,0,1,0,1,0,0,1,0,0,0,1,0,0,0,0,1,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,1,0,1,0,0,0,0,1,1,Migraine without Aura
+0,0,0,0,1,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,0,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,Migraine without Aura
+0,0,1,0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Migraine without Aura
+0,0,1,0,1,1,0,1,0,0,1,0,1,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,0,1,0,1,1,0,0,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,0,0,1,0,0,1,0,0,0,0,0,0,0,1,0,Migraine without Aura
+0,0,0,0,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,Migraine without Aura
+0,0,1,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,0,0,0,1,0,0,1,0,0,1,1,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,1,1,0,0,1,0,0,1,0,0,0,0,0,1,Migraine without Aura
+0,1,0,0,0,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,1,0,1,0,0,0,0,0,0,Migraine without Aura
+1,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,1,0,0,Migraine without Aura
+0,0,0,0,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,Migraine without Aura
+1,0,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,1,0,0,0,0,0,0,0,0,Migraine without Aura
+1,0,0,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,Migraine without Aura
+0,0,0,0,0,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,0,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,0,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,1,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,0,0,0,1,0,1,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,1,1,0,0,0,1,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,1,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,0,0,1,0,0,0,0,0,1,0,0,0,1,0,0,Migraine without Aura
+0,0,0,0,1,0,0,1,0,0,1,0,0,0,0,1,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,0,0,1,1,0,0,1,0,0,0,1,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,0,1,0,0,0,1,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,1,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,1,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,1,0,0,0,Migraine without Aura
+0,0,0,0,1,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,1,0,1,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,1,0,0,0,Migraine without Aura
+0,0,0,0,1,0,0,1,0,0,1,1,0,1,0,0,0,0,0,0,Migraine without Aura
+1,0,0,0,1,0,0,1,0,0,1,0,0,1,0,0,0,1,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,0,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,0,1,0,1,0,0,1,0,1,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,1,1,1,0,1,0,0,0,0,0,0,0,0,1,Migraine without Aura
+0,0,1,0,1,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,0,1,0,1,0,1,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,0,1,0,1,0,0,1,1,0,0,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,1,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,1,0,0,1,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,1,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+1,0,1,0,1,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,0,0,0,1,0,0,0,0,0,1,Migraine without Aura
+0,0,0,0,0,1,0,1,0,0,0,0,0,1,0,0,0,0,1,0,Migraine without Aura
+0,0,0,1,1,1,0,1,0,0,1,0,0,1,0,0,1,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,1,0,1,0,0,0,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,1,0,0,0,1,0,0,1,0,0,0,Migraine without Aura
+0,0,0,0,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,0,0,1,0,0,1,1,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,1,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,0,0,0,0,1,0,0,Migraine without Aura
+0,0,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,Migraine without Aura
+1,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,1,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,0,0,1,Migraine without Aura
+0,0,0,0,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,0,1,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,1,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,1,1,1,0,1,0,1,1,0,0,0,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,0,1,0,0,0,1,0,0,1,0,0,1,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,0,0,1,0,0,1,0,1,1,0,0,1,1,0,0,Migraine without Aura
+0,0,0,0,0,1,0,1,0,0,1,0,1,0,0,0,0,0,0,0,Migraine without Aura
+0,1,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+1,0,0,0,0,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,0,1,0,1,0,1,1,0,0,0,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,1,0,0,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,1,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,Migraine without Aura
+1,0,0,0,1,0,0,1,0,1,1,0,0,0,0,0,0,0,0,1,Migraine without Aura
+0,0,0,0,1,1,0,0,0,1,0,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,0,1,0,1,0,0,1,0,1,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,0,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,0,1,0,1,0,0,1,0,0,1,0,1,0,0,0,1,Migraine without Aura
+0,1,0,0,1,0,0,1,0,0,1,1,0,1,0,0,0,0,0,0,Migraine without Aura
+0,1,0,0,1,1,0,1,0,0,1,0,0,1,0,0,1,0,0,0,Migraine without Aura
+0,0,1,0,1,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,0,1,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+1,0,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,Migraine without Aura
+1,0,0,0,1,1,0,1,0,0,1,1,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,1,1,0,0,1,0,0,1,0,0,1,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,0,1,0,0,0,0,0,Migraine without Aura
+1,0,0,0,1,0,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,1,1,0,0,1,0,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,0,1,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,1,0,0,1,1,0,0,0,0,0,Migraine without Aura
+0,0,0,0,1,1,0,1,0,0,0,0,1,0,0,0,0,0,0,0,Migraine without Aura
+1,0,0,1,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,1,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,1,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,1,1,0,0,0,0,1,0,0,1,0,0,1,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,1,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,0,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,1,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,0,1,0,0,0,0,1,0,0,1,0,0,1,0,1,0,0,0,0,Gastritis / Functional Dyspepsia
+0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,0,0,0,0,1,0,0,1,0,0,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,0,0,0,0,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,0,0,0,1,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,1,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,1,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,0,1,0,0,0,1,1,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,0,0,0,0,1,0,0,0,0,1,0,0,0,1,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,1,1,0,0,0,0,1,0,0,1,0,0,0,1,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,1,0,0,Gastritis / Functional Dyspepsia
+1,0,1,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,1,Gastritis / Functional Dyspepsia
+1,0,0,0,1,1,0,0,0,0,1,1,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,0,1,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,1,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,1,1,1,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,1,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,1,0,0,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,1,0,1,0,0,1,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,1,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,1,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,1,0,0,Gastritis / Functional Dyspepsia
+1,0,1,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,1,0,1,0,1,0,0,1,0,1,0,0,1,0,0,0,0,1,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,1,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,0,1,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,1,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,1,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,Gastritis / Functional Dyspepsia
+0,0,1,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,0,0,0,0,1,0,0,0,0,1,1,1,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,0,1,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,1,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,1,0,1,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,1,0,1,0,0,1,0,1,0,0,0,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,1,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,1,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,1,0,0,1,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,1,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,1,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,0,1,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,1,1,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,1,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,0,0,0,0,0,1,0,1,1,0,0,0,0,1,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,1,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,1,0,0,1,1,0,0,0,0,1,0,0,1,1,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,1,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,1,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,1,Gastritis / Functional Dyspepsia
+0,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,0,1,0,0,1,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,0,0,0,0,1,0,0,0,1,1,0,0,1,0,0,1,0,0,0,Gastritis / Functional Dyspepsia
+0,0,1,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,0,0,1,0,1,0,0,0,0,0,0,1,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,1,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,1,Gastritis / Functional Dyspepsia
+1,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,1,0,1,0,0,1,0,0,0,0,1,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,1,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,1,0,1,0,1,0,0,0,0,1,0,0,0,0,1,1,0,0,0,Gastritis / Functional Dyspepsia
+0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,1,0,1,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,0,0,0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,1,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,1,0,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,1,0,0,0,1,0,0,0,0,1,1,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,1,0,1,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,1,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,1,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,1,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,1,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,0,0,0,1,Gastritis / Functional Dyspepsia
+1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,1,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,1,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,1,1,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,1,0,0,1,0,0,1,0,0,1,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,1,1,1,0,0,0,0,1,Gastritis / Functional Dyspepsia
+0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,1,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,1,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,0,0,1,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,0,0,1,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,0,0,0,1,0,0,0,1,0,Gastritis / Functional Dyspepsia
+0,0,0,1,0,1,0,0,0,0,1,1,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,0,0,0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,1,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,Gastritis / Functional Dyspepsia
+1,0,0,0,0,1,0,0,0,0,1,1,0,1,1,0,0,0,0,0,Gastritis / Functional Dyspepsia
+0,0,0,0,0,1,0,0,0,0,1,0,0,1,1,0,0,1,1,0,Gastritis / Functional Dyspepsia
+0,1,1,0,1,0,0,1,1,0,1,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+1,1,0,0,1,0,0,1,0,0,0,0,0,0,1,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+1,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,0,0,0,1,0,0,0,1,0,1,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,1,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,0,0,0,1,1,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,1,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,1,1,0,0,1,1,0,1,0,0,0,0,0,0,0,1,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,1,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,0,0,1,1,1,0,0,0,0,1,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,0,0,0,1,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,1,0,1,0,0,1,0,0,0,0,0,0,0,0,1,0,1,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,1,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,0,0,0,0,1,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,0,0,0,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,1,Hypertensive Crisis Warning / Cardiovascular Strain
+0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,1,0,1,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,1,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,1,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,0,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+1,0,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,0,0,1,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,0,0,0,0,0,0,1,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,0,0,0,1,1,1,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,1,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,1,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,1,0,1,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+1,1,0,0,1,0,1,1,1,0,0,0,1,0,1,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,0,1,0,0,0,0,0,0,1,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,0,0,1,0,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,1,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,1,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+1,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,1,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,1,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,1,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,0,0,0,1,0,0,1,1,0,1,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,0,0,0,1,0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,1,0,1,0,0,1,1,0,1,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,0,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,1,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+1,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,1,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,1,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,0,0,1,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,0,0,0,1,0,0,1,0,0,1,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,0,1,0,0,0,0,1,1,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,0,0,1,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,1,0,0,0,1,0,0,0,0,1,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,1,0,1,0,0,1,1,0,0,0,1,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,0,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,0,0,0,1,1,0,0,0,0,0,0,0,1,0,1,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,0,0,0,1,0,0,1,0,0,0,0,0,1,0,1,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,1,1,1,0,1,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,1,1,0,1,0,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+1,1,0,0,1,0,0,1,1,1,0,0,0,1,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,0,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,1,0,0,0,0,0,1,0,1,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,1,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,0,0,0,1,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+1,0,0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,0,0,0,1,1,0,0,0,0,0,0,1,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,0,1,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,1,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,1,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,1,Hypertensive Crisis Warning / Cardiovascular Strain
+0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,1,0,1,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,0,0,0,1,0,0,0,0,0,0,1,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,0,0,0,1,0,0,1,1,1,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,1,0,0,1,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,1,0,0,0,0,0,1,0,0,1,Hypertensive Crisis Warning / Cardiovascular Strain
+0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,0,0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,1,1,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,0,0,0,1,1,0,1,1,0,0,0,0,0,0,0,1,0,1,1,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,1,0,0,0,0,1,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,1,1,1,0,0,1,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+1,0,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,1,Hypertensive Crisis Warning / Cardiovascular Strain
+0,0,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,1,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,0,0,0,1,1,1,0,0,0,0,0,0,1,1,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,0,1,0,0,0,0,0,0,1,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,0,0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,1,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+1,1,0,0,1,0,0,1,1,1,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,1,0,0,0,0,0,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,1,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,1,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,0,0,0,1,0,1,1,1,0,0,0,0,0,0,1,0,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+1,1,0,0,1,1,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,1,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,0,0,0,1,0,0,1,1,0,0,0,0,1,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,1,1,0,0,1,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
+0,1,0,1,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Hypertensive Crisis Warning / Cardiovascular Strain
