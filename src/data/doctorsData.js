@@ -1,0 +1,110 @@
+// Sample Doctor Directory Profiles (Demo Data Only)
+
+export const SAMPLE_DOCTORS = [
+  {
+    id: 'doc-1',
+    name: 'Dr. Sarah Mitchell, MD',
+    specialty: 'Internal Medicine',
+    subSpecialty: 'General Diagnostics & Primary Care',
+    rating: 4.9,
+    reviewsCount: 142,
+    experienceYears: 14,
+    hospital: 'Apex Memorial Healthcare Center',
+    location: 'Downtown Medical Campus',
+    avatar: 'https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&q=80&w=300',
+    about: 'Board-certified internist with specialized focus on preventive health assessments, chronic condition management, and diagnostic evaluation of complex systemic symptoms.',
+    availability: 'Available Today (Demo)',
+    languages: ['English', 'Spanish'],
+    consultationModes: ['In-Clinic', 'Teleconsultation']
+  },
+  {
+    id: 'doc-2',
+    name: 'Dr. Rajesh Anand, MBBS, MD',
+    specialty: 'Pulmonology',
+    subSpecialty: 'Respiratory Medicine & Allergy Care',
+    rating: 4.8,
+    reviewsCount: 189,
+    experienceYears: 18,
+    hospital: 'Fortis Pulmonary & Chest Institute',
+    location: 'Northside Medical Plaza',
+    avatar: 'https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&q=80&w=300',
+    about: 'Senior chest specialist focusing on acute bronchial diseases, persistent coughing, asthma management, and post-viral pulmonary rehabilitation.',
+    availability: 'Next Day (Demo)',
+    languages: ['English', 'Hindi', 'Punjabi'],
+    consultationModes: ['In-Clinic', 'Teleconsultation']
+  },
+  {
+    id: 'doc-3',
+    name: 'Dr. Emily Chen, MD, FACC',
+    specialty: 'Cardiology',
+    subSpecialty: 'Preventive Cardiovascular Medicine',
+    rating: 4.95,
+    reviewsCount: 220,
+    experienceYears: 16,
+    hospital: 'Heart & Vascular Diagnostic Pavilion',
+    location: 'Metropolitan Medical Park',
+    avatar: 'https://images.unsplash.com/photo-1594824813576-96b445778a83?auto=format&fit=crop&q=80&w=300',
+    about: 'Cardiologist dedicated to early detection of cardiovascular disease, blood pressure management, arrhythmia evaluations, and chest symptom investigations.',
+    availability: 'By Appointment (Demo)',
+    languages: ['English', 'Mandarin'],
+    consultationModes: ['In-Clinic']
+  },
+  {
+    id: 'doc-4',
+    name: 'Dr. Marcus Vance, MD, PhD',
+    specialty: 'Neurology',
+    subSpecialty: 'Headache & Cerebrovascular Disorders',
+    rating: 4.85,
+    reviewsCount: 165,
+    experienceYears: 15,
+    hospital: 'St. Jude Neurological Specialty Hospital',
+    location: 'West End Health Quarter',
+    avatar: 'https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&q=80&w=300',
+    about: 'Expert clinical neurologist diagnosing migraine syndromes, tension headaches, cervical spine neuralgias, and peripheral neuropathies.',
+    availability: 'Available Tomorrow (Demo)',
+    languages: ['English'],
+    consultationModes: ['In-Clinic', 'Teleconsultation']
+  },
+  {
+    id: 'doc-5',
+    name: 'Dr. Priya Sharma, MD',
+    specialty: 'Gastroenterology',
+    subSpecialty: 'Digestive Health & Endoscopy',
+    rating: 4.78,
+    reviewsCount: 130,
+    experienceYears: 12,
+    hospital: 'City Digestive Health Center',
+    location: 'Central Avenue Medical Suite',
+    avatar: 'https://images.unsplash.com/photo-1651008376811-b90baee60c1f?auto=format&fit=crop&q=80&w=300',
+    about: 'Gastrointestinal disease specialist providing thorough care for acute gastroenteritis, GERD, abdominal pain workups, and metabolic liver conditions.',
+    availability: 'Available Today (Demo)',
+    languages: ['English', 'Hindi'],
+    consultationModes: ['In-Clinic', 'Teleconsultation']
+  },
+  {
+    id: 'doc-6',
+    name: 'Dr. David Morales, MD',
+    specialty: 'Orthopedics',
+    subSpecialty: 'Spine & Musculoskeletal Rehabilitation',
+    rating: 4.9,
+    reviewsCount: 204,
+    experienceYears: 20,
+    hospital: 'Orthopedic Spine & Joint Specialty Hospital',
+    location: 'Southside Ortho Clinic',
+    avatar: 'https://images.unsplash.com/photo-1582750433449-648ed127bb54?auto=format&fit=crop&q=80&w=300',
+    about: 'Orthopedic spine specialist focusing on conservative management of lower back pain, disc herniation, postural strains, and physical therapy coordination.',
+    availability: 'Available Friday (Demo)',
+    languages: ['English', 'Spanish'],
+    consultationModes: ['In-Clinic']
+  }
+];
+
+export const SPECIALTY_CATEGORIES = [
+  'All Specialties',
+  'Internal Medicine',
+  'Pulmonology',
+  'Cardiology',
+  'Neurology',
+  'Gastroenterology',
+  'Orthopedics'
+];
